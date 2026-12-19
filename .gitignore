@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+backend/dist/
+backend/public/
+.env
+backend/.env
+cookies.txt
+backend/cookies.txt
+.DS_Store
+*.log
+.idea/
+.vscode/
+coverage/
