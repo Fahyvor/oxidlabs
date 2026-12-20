@@ -10,7 +10,7 @@ export default function Dashboard() {
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-stone-200 pb-6">
         <div>
           <p className="text-[10px] font-mono uppercase tracking-[0.25em] text-elrey-accent font-bold">
-            // OXIDLABS CONSOLE
+            OXIDLABS CONSOLE
           </p>
           <h1 className="text-2xl sm:text-3xl font-light text-stone-900 mt-1">
             Welcome back,{" "}
@@ -38,7 +38,7 @@ export default function Dashboard() {
         >
           <div className="flex justify-between items-center">
             <h2 className="text-xs font-mono font-bold text-elrey-accent tracking-widest">
-              GLOBAL PHONE NUMBERS (TELNYX)
+              GLOBAL PHONE NUMBERS
             </h2>
             <span className="text-[10px] font-mono uppercase bg-white border border-stone-200 px-2 py-0.5 rounded text-stone-600">
               NEW
@@ -46,25 +46,7 @@ export default function Dashboard() {
           </div>
           <p className="text-xs text-stone-600 mt-2 leading-relaxed">
             Search available local, toll-free, and mobile numbers worldwide,
-            verify regulatory compliance, and buy in Naira via Bachs.
-          </p>
-        </div>
-
-        <div
-          onClick={() => navigate("/payouts")}
-          className="cursor-pointer border border-stone-200 p-6 rounded-md bg-[#F5F2EB]/60 hover:border-elrey-accent transition"
-        >
-          <div className="flex justify-between items-center">
-            <h2 className="text-xs font-mono font-bold text-elrey-accent tracking-widest">
-              NAIRA BANK DETAILS & PAYOUTS (BACHS)
-            </h2>
-            <span className="text-[10px] font-mono uppercase bg-white border border-stone-200 px-2 py-0.5 rounded text-stone-600">
-              NGN
-            </span>
-          </div>
-          <p className="text-xs text-stone-600 mt-2 leading-relaxed">
-            Verify Nigerian bank accounts, fund your Naira wallet with Bachs
-            Checkout, and trigger instant NGN payouts.
+            verify regulatory compliance, and buy in Naira.
           </p>
         </div>
 

@@ -61,6 +61,8 @@ export const googleCallback = async (req: Request, res: Response): Promise<void>
       return;
     }
 
+    // return console.log("User details", payload)
+
     let user = await prisma.user.findUnique({
       where: { email },
     });

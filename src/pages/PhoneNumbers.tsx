@@ -327,14 +327,14 @@ const PhoneNumbers: React.FC = () => {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-stone-200 pb-6">
         <div>
           <p className="text-[10px] font-mono uppercase tracking-[0.25em] text-elrey-accent font-bold">
-            // GLOBAL TELEPHONY · TELNYX + BACHS
+            GLOBAL TELEPHONY
           </p>
           <h1 className="text-3xl font-light text-stone-900 mt-1">
             Acquire Global <span className="font-semibold">Phone Numbers</span>
           </h1>
           <p className="text-xs text-stone-500 mt-1">
-            Search live Telnyx inventory worldwide and settle in Nigerian Naira
-            (₦{fxRate.toLocaleString()}/USD).
+            Search live inventory worldwide and settle in Nigerian Naira
+            {/* (₦{fxRate.toLocaleString()}/USD). */}
           </p>
         </div>
 
@@ -555,7 +555,7 @@ const PhoneNumbers: React.FC = () => {
                 disabled={searching}
                 className="px-8 py-3 bg-elrey-accent text-white text-[11px] font-mono font-bold uppercase tracking-[0.25em] rounded-sm hover:bg-elrey-primary transition cursor-pointer disabled:opacity-50"
               >
-                {searching ? "Searching Telnyx..." : "Search Global Numbers"}
+                {searching ? "Searching ..." : "Search Numbers"}
               </button>
             </div>
           </form>

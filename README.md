@@ -33,7 +33,6 @@ Unified full-stack platform migrated from `url-shortner` and `url-shortener-ui` 
 ```bash
 npm install
 cp backend/.env.example backend/.env
-# Fill DATABASE_URL, GOOGLE_*, JWT_SECRET, TELNYX_API_KEY, and BACHS_API_KEY in backend/.env
 npm run db:generate
 npm run db:push
 npm run dev:full

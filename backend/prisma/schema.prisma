@@ -25,7 +25,7 @@ model User {
   provider           String              @default("google")
   nairaBalance       Decimal             @default(0) @db.Decimal(18, 2)
   createdAt          DateTime            @default(now())
-  updatedAt          DateTime            @updatedAt
+  updatedAt          DateTime            @default(now()) @updatedAt
   urls               Url[]
   nairaBankDetails   NairaBankDetail[]
   phoneNumberOrders  PhoneNumberOrder[]
